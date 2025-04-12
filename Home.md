@@ -18,7 +18,7 @@ From the syllabus: "This course is a thorough review of the foundational protoco
 
 # Lab Journals
 ## Week 1: Introduction
-> [[Intro to Wireshark]]
+> Intro to Wireshark (Canvas Quiz)    
 > [[Setup Kali Linux]]
 
 ## Week 2: OSI
@@ -30,7 +30,7 @@ From the syllabus: "This course is a thorough review of the foundational protoco
 > [[MAC OUI and MAC Spoofing Lab]]
 
 ## Week 4: IP/ICMP
-> [[IP/ICMP Lab]]
+> IP/ICMP Lab (Canvas Quiz)
 > [[Packet Tracer - Single Router Lab]]
 > [[Packet Tracer - 2-Router Lab]]
 
@@ -38,7 +38,7 @@ From the syllabus: "This course is a thorough review of the foundational protoco
 > [[IP/Subnet Mask Exercises]]
 
 ## Week 6: Subnetting
-> [[Subnetting Enterprise Activity]]
+> Subnetting Enterprise Activity (Canvas Quiz)
 > [[Subnetting Enterprise]]
 > [[Simple Subnetting in Packet Tracer]]
 
@@ -46,21 +46,21 @@ From the syllabus: "This course is a thorough review of the foundational protoco
 > [[NAT in Packet Tracer]]
 
 ## Week 8: Ipv6 Addressing
-> [[IPv6 Lab]]
+> IPv6 Lab (Canvas Quiz)
 > [[IPv6 Packet Tracer]]
 
 ## Week 9: TCP
-> [[TCP Analysis]]     
+> TCP Analysis (Canvas Quiz)       
 > [[TCP Handshake and Connection Termination]]     
-> [[TCP Sequence Numbers]]      
-> [[TCP Window Size and Retransmission]] 
+> TCP Sequence Numbers (Canvas Quiz)      
+> TCP Window Size and Retransmission (Canvas Quiz) 
 
 ## Week 10: UDP / DHCP
 > [[UDP Traffic Capture and Analysis]]    
-> [[DHCP Decode]]
+> DHCP Decode (Canvas Quiz)
 
 # Week 11: DNS
-> [[DNS Decode]]    
+> DNS Decode (Canvas Quiz)    
 > [[DNS and nslookup]]     
 > [[VLANs in Packet Tracer]]
 
@@ -73,7 +73,7 @@ From the syllabus: "This course is a thorough review of the foundational protoco
 # Week 14: HTTP
 > [[HTTP Response Codes]]      
 > [[HTTP Status Code]]       
-> [[HTTP GET and POST Review]]      
+> HTTP GET and POST Review (Canvas Quiz)      
 
 # Week 15: HTTPS
-> [[HTTP(s) TLS]]
+> HTTP(s) TLS (Canvas Quiz)
