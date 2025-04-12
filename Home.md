@@ -18,35 +18,35 @@ From the syllabus: "This course is a thorough review of the foundational protoco
 
 # Lab Journals
 ## Week 1: Introduction
-> Intro to Wireshark (Canvas Quiz)    
+> Intro to Wireshark (Canvas Quiz)      
 > [[Setup Kali Linux]]
 
 ## Week 2: OSI
-> [[OSI Observation Capture]]
+> [[OSI Observation Capture]]      
 > [[Packet Headers]]
 
 ## Week 3: ARP
-> [[Observing Address Resolution Protocol (ARP)]]
+> [[Observing Address Resolution Protocol (ARP)]]         
 > [[MAC OUI and MAC Spoofing Lab]]
 
 ## Week 4: IP/ICMP
-> IP/ICMP Lab (Canvas Quiz)
-> [[Packet Tracer - Single Router Lab]]
+> IP/ICMP Lab (Canvas Quiz)        
+> [[Packet Tracer - Single Router Lab]]        
 > [[Packet Tracer - 2-Router Lab]]
 
 ## Week 5: Subnetting
 > [[IP/Subnet Mask Exercises]]
 
 ## Week 6: Subnetting
-> Subnetting Enterprise Activity (Canvas Quiz)
-> [[Subnetting Enterprise]]
+> Subnetting Enterprise Activity (Canvas Quiz)        
+> [[Subnetting Enterprise]]        
 > [[Simple Subnetting in Packet Tracer]]
 
 ## Week 7: NAT
 > [[NAT in Packet Tracer]]
 
 ## Week 8: Ipv6 Addressing
-> IPv6 Lab (Canvas Quiz)
+> IPv6 Lab (Canvas Quiz)        
 > [[IPv6 Packet Tracer]]
 
 ## Week 9: TCP
